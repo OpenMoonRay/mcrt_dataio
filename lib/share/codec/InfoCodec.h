@@ -4,6 +4,7 @@
 
 #include <scene_rdl2/common/math/Vec3.h>
 
+#include <cstdint>
 #include <memory>
 #include <functional>           // function
 #include <string>
